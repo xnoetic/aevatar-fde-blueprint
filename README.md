@@ -2,7 +2,7 @@
 
 把 aevatar 改造成 **FDE（Forward Deployed Engineer）实施平台**的改造方案。
 
-📄 **方案说明页**：https://docs.xnoetic.com/aevatar-fde-blueprint/
+📄 **方案说明页**：[docs/index.html](docs/index.html)（下载后用浏览器打开）
 
 ## 一句话
 
